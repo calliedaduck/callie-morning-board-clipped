@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Board, Clipped</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="board-workspace" aria-label="Morning Board Workspace">
+    <section class="wood-board" aria-label="Pale-wood board">
+      <div class="brass-clip" aria-hidden="true">
+        <span class="clip-hinge"></span>
+        <span class="clip-plate"></span>
+      </div>
+
+      <article class="cream-paper" aria-label="Cream paper sheet">
+        <header class="paper-header">
+          <h1 class="paper-title">Morning Board, Clipped</h1>
+          <span id="board-status" class="status-text" aria-live="polite">Ready</span>
+        </header>
+
+        <div class="paper-body">
+          <label for="main-notes" class="visually-hidden">Morning notes</label>
+          <textarea id="main-notes" class="main-notes" rows="8" placeholder="Jot something quiet..."></textarea>
+
+          <section class="cubby-rack" aria-label="Matte-sage cubby notes">
+            <div class="cubby-header">
+              <h2 class="section-label">Cubby Notes</h2>
+              <button type="button" id="add-cubby-btn" class="btn-quiet">+ Pin note</button>
+            </div>
+            <ul id="cubby-list" class="cubby-list"></ul>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <aside class="studio-toolbar" aria-label="Pigment swatches and board actions">
+      <section class="swatch-panel" aria-label="Casein pigment swatches">
+        <h2 class="section-label">Casein Swatches</h2>
+        <div id="swatch-grid" class="swatch-grid" role="radiogroup" aria-label="Select pigment swatch">
+          <button type="button" class="swatch-btn" data-swatch="raw-chalk" data-label="Raw Chalk" role="radio" aria-checked="true" aria-label="Raw Chalk"></button>
+          <button type="button" class="swatch-btn" data-swatch="matte-sage" data-label="Matte Sage" role="radio" aria-checked="false" aria-label="Matte Sage"></button>
+          <button type="button" class="swatch-btn" data-swatch="warm-ochre" data-label="Warm Ochre" role="radio" aria-checked="false" aria-label="Warm Ochre"></button>
+          <button type="button" class="swatch-btn" data-swatch="slate-ash" data-label="Slate Ash" role="radio" aria-checked="false" aria-label="Slate Ash"></button>
+          <button type="button" class="swatch-btn" data-swatch="dried-fig" data-label="Dried Fig" role="radio" aria-checked="false" aria-label="Dried Fig"></button>
+        </div>
+        <p id="active-swatch-name" class="swatch-caption">Raw Chalk</p>
+      </section>
+
+      <section class="action-panel" aria-label="Board actions">
+        <button type="button" id="export-btn" class="btn-action">Export .txt</button>
+        <button type="button" id="clear-btn" class="btn-action btn-subtle">Clear sheet</button>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>
